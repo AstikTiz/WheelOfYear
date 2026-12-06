@@ -308,7 +308,7 @@
   .daygroup{margin:6px 2px 12px}
   .daygroup h4{margin:0 0 6px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ochre);
     border-bottom:1px solid rgba(168,118,43,.25);padding-bottom:5px}
-  .entry{margin:8px 0;padding:10px 12px;border-left:3px solid rgba(168,118,43,.55);background:rgba(255,250,235,.55);border-radius:0 4px 4px 0}
+  .entry{margin:8px 0;padding:10px 12px;border-left:3px solid rgba(168,118,43,.55);background:rgba(255,250,235,.76);border-radius:0 4px 4px 0}
   .entry h5{margin:0 0 4px;font-size:13.5px;color:var(--red);letter-spacing:.03em}
   .entry .meta{font-size:10.5px;color:rgba(80,55,25,.72);margin-bottom:5px}
   .entry p{margin:0;font-size:13.5px;line-height:1.5;white-space:pre-wrap;color:#3a2a16}
@@ -1381,8 +1381,8 @@ initPager();
     const art=document.getElementById('noteArt');
     const dark=document.documentElement.dataset.theme==='dark';
     const tint=dark
-      ? 'linear-gradient(rgba(18,30,23,.86),rgba(18,30,23,.86))'
-      : 'linear-gradient(rgba(249,247,233,.86),rgba(249,247,233,.86))';
+      ? 'linear-gradient(rgba(18,30,23,.52),rgba(18,30,23,.52))'
+      : 'linear-gradient(rgba(249,247,233,.30),rgba(249,247,233,.30))';
     art.style.backgroundImage=tint+',url("'+(ART[category]||ART_DEFAULT)+'")';
   }
   function fmtDay(d){
