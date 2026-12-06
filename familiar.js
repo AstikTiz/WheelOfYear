@@ -75,7 +75,7 @@
     listven: {
       title: 'кролик', epithet: 'Листвень',
       egg: 'images/listven/listven-egg.png',
-      hatchVideo: null,
+      hatchVideo: 'images/listven/listven_hatch.webm',
       hatchPng: 'images/listven/listven-hatch.png',
       born: 'images/listven/listven-hatch.png',
       portrait: 'images/listven/listven-portrait.jpg',
