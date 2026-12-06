@@ -6,6 +6,7 @@ on:
     paths:
       - 'index.html'
       - 'bg.png'
+      - 'familiar.js'
       - 'images/**'
       - 'android/**'
       - '.github/workflows/android-apk.yml'
