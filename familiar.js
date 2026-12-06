@@ -55,7 +55,7 @@
       adult: { winter: 'images/raven/raven-winter.png', spring: 'images/raven/raven-spring.png',
                summer: 'images/raven/raven-summer.png', autumn: 'images/raven/raven-autumn.png' },
       young: { winter: 'images/raven/raven-young-winter.png', spring: 'images/raven/raven-young-spring.png',
-               autumn: 'images/raven/raven-young-autumn.png' },
+               summer: 'images/raven/raven-young-summer.png', autumn: 'images/raven/raven-young-autumn.png' },
       own: ['Я помню место, где лежит блестящее. Все вороны помнят. Это наше дело.',
             'С высоты дуба твой год выглядит почти круглым. Почти.']
     },
