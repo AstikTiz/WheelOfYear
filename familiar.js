@@ -66,7 +66,7 @@
       egg: null,
       hatchVideo: 'images/snake/snake_hatch.webm',
       born: null,
-      portrait: 'images/snake/snake-summer.png',
+      portrait: 'images/snake/snake-portrait.jpg',
       adult: { winter: 'images/snake/snake-winter.png', spring: 'images/snake/snake-spring.png',
                summer: 'images/snake/snake-summer.png', autumn: 'images/snake/snake-autumn.png' },
       young: { winter: 'images/snake/snake-young-winter.png', spring: 'images/snake/snake-young-spring.png',
