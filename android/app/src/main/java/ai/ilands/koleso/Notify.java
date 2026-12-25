@@ -36,7 +36,7 @@ public class Notify extends BroadcastReceiver {
         int doy = now.get(Calendar.DAY_OF_YEAR) * 10000 + now.get(Calendar.YEAR) % 100;
         if (p.getInt(KEY_LAST, -1) == doy) return; // уже было сегодня
         p.edit().putInt(KEY_LAST, doy).apply();
-        show(c, KolesoDays.line(now, isSouth(c)));
+        show(c, KolesoDays.notice(now, isSouth(c)));
         schedule(c); // после неточного срабатывания будильник ставим заново на завтра
     }
 

@@ -122,7 +122,7 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void testNotification() {
             askNotifications();
-            Notify.show(ctx, KolesoDays.line(java.util.Calendar.getInstance()));
+            Notify.show(ctx, KolesoDays.notice(java.util.Calendar.getInstance(), Notify.isSouth(ctx)));
         }
 
         /** Сохраняет рисунок руны в Pictures/Koleso. */
