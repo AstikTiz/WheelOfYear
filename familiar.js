@@ -63,7 +63,7 @@
     },
     snake: {
       title: 'змея', epithet: 'Гладкая',
-      egg: null,
+      egg: EGG_FALLBACK,
       hatchVideo: 'images/snake/snake_hatch.webm',
       born: null,
       portrait: 'images/snake/snake-portrait.jpg',
@@ -90,14 +90,14 @@
     },
     dreven: {
       title: 'древень', epithet: 'Корнехват',
-      egg: null, hatchVideo: null, portrait: null,
+      egg: EGG_FALLBACK, hatchVideo: null, portrait: null,
       adult: {}, young: {},
       own: ['Мой мох сегодня гуще вчерашнего. Это хороший знак для твоих замыслов.',
             'Я стоял неподвижно семь дней. Мимо прошли олень, две сныти и твоя мысль.']
     },
     owl: {
       title: 'сова', epithet: 'Полуночница',
-      egg: null, hatchVideo: null, portrait: null,
+      egg: EGG_FALLBACK, hatchVideo: null, portrait: null,
       adult: {}, young: {},
       own: ['Я видела вещие сны. За себя и за тебя — пока ты спала.',
             'Глаз у меня два, а видится семью. Особенно то, что ты откладываешь.']
