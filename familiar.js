@@ -41,8 +41,10 @@
       hatchVideo: 'images/cat/cat_hatch.webm',
       born: 'images/cat/cat-born.png',
       portrait: 'images/familiar-portrait.jpg',
-      adult: { autumn: 'images/cat/cat-autumn.png' },
-      young: { summer: 'images/cat/cat-young-summer.png', autumn: 'images/cat/cat-young-autumn.png' },
+      adult: { winter: 'images/cat/cat-winter.png', spring: 'images/cat/cat-spring.png',
+               summer: 'images/cat/cat-summer.png', autumn: 'images/cat/cat-autumn.png' },
+      young: { winter: 'images/cat/cat-young-winter.png', spring: 'images/cat/cat-young-spring.png',
+               summer: 'images/cat/cat-young-summer.png', autumn: 'images/cat/cat-young-autumn.png' },
       own: ['Я крался за зайцем. Зачем — не спрашивай. Коты так не объясняют.',
             'Ночью я ходил по краю мира. Край оказался мягким, как мох.']
     },
