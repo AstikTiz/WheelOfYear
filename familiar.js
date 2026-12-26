@@ -97,8 +97,14 @@
     },
     owl: {
       title: 'сова', epithet: 'Полуночница',
-      egg: EGG_FALLBACK, hatchVideo: null, born: 'images/owl/owl-born.png', portrait: null,
-      adult: {}, young: {},
+      egg: EGG_FALLBACK,
+      hatchVideo: 'images/owl/owl_hatch.webm',
+      born: 'images/owl/owl-born.png',
+      portrait: 'images/owl/owl-portrait.jpg',
+      adult: { winter: 'images/owl/owl-winter.png', spring: 'images/owl/owl-spring.png',
+               summer: 'images/owl/owl-summer.png', autumn: 'images/owl/owl-autumn.png' },
+      young: { winter: 'images/owl/owl-young-winter.png', spring: 'images/owl/owl-young-spring.png',
+               summer: 'images/owl/owl-young-summer.png', autumn: 'images/owl/owl-young-autumn.png' },
       own: ['Я видела вещие сны. За себя и за тебя — пока ты спала.',
             'Глаз у меня два, а видится семью. Особенно то, что ты откладываешь.']
     }
