@@ -90,8 +90,14 @@
     },
     dreven: {
       title: 'древень', epithet: 'Корнехват',
-      egg: EGG_FALLBACK, hatchVideo: null, portrait: null,
-      adult: {}, young: {},
+      egg: EGG_FALLBACK,
+      hatchVideo: 'images/dreven/dreven_hatch.webm',
+      born: 'images/dreven/dreven-born.png',
+      portrait: null,
+      adult: { winter: 'images/dreven/dreven-winter.png', spring: 'images/dreven/dreven-spring.png',
+               summer: 'images/dreven/dreven-summer.png', autumn: 'images/dreven/dreven-autumn.png' },
+      young: { winter: 'images/dreven/dreven-young-winter.png', spring: 'images/dreven/dreven-young-spring.png',
+               summer: 'images/dreven/dreven-young-summer.png', autumn: 'images/dreven/dreven-young-autumn.png' },
       own: ['Мой мох сегодня гуще вчерашнего. Это хороший знак для твоих замыслов.',
             'Я стоял неподвижно семь дней. Мимо прошли олень, две сныти и твоя мысль.']
     },
