@@ -93,7 +93,7 @@
       egg: EGG_FALLBACK,
       hatchVideo: 'images/dreven/dreven_hatch.webm',
       born: 'images/dreven/dreven-born.png',
-      portrait: null,
+      portrait: 'images/dreven/dreven-portrait.jpg',
       adult: { winter: 'images/dreven/dreven-winter.png', spring: 'images/dreven/dreven-spring.png',
                summer: 'images/dreven/dreven-summer.png', autumn: 'images/dreven/dreven-autumn.png' },
       young: { winter: 'images/dreven/dreven-young-winter.png', spring: 'images/dreven/dreven-young-spring.png',
