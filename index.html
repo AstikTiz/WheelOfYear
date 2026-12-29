@@ -537,14 +537,14 @@
 <script>
 /* ---------- the eight sabbats: month is 1-based ---------- */
 const SABBATS = [
-  {name:"Имболк", gen:"Имболка",   m:2,  d:2,  season:"зима",  note:"первое дыхание весны, свечи и молоко"},
-  {name:"Остара", gen:"Остары",   m:3,  d:20, season:"весна", note:"равноденствие, яйцо и всходы"},
-  {name:"Белтайн", gen:"Белтайна",  m:5,  d:1,  season:"весна", note:"костры, союз, живой огонь"},
-  {name:"Лита", gen:"Литы",     m:6,  d:21, season:"лето",  note:"солнцестояние, полная сила года"},
-  {name:"Лугнасад", gen:"Лугнасада", m:8,  d:1,  season:"лето",  note:"первый сноп, жатва и ремесло"},
-  {name:"Мабон", gen:"Мабона",    m:9,  d:22, season:"осень", note:"равноденствие, счёт и благодарность"},
-  {name:"Самхейн", gen:"Самхейна",  m:10, d:31, season:"осень", note:"тонкая завеса, память, порог"},
-  {name:"Йоль", gen:"Йоля",     m:12, d:21, season:"зима",  note:"солнце рождается заново"}
+  {name:"Имболк", gen:"Имболка", ins:"Имболком",   m:2,  d:2,  season:"зима",  note:"первое дыхание весны, свечи и молоко"},
+  {name:"Остара", gen:"Остары", ins:"Остарой",   m:3,  d:20, season:"весна", note:"равноденствие, яйцо и всходы"},
+  {name:"Белтайн", gen:"Белтайна", ins:"Белтайном",  m:5,  d:1,  season:"весна", note:"костры, союз, живой огонь"},
+  {name:"Лита", gen:"Литы", ins:"Литой",     m:6,  d:21, season:"лето",  note:"солнцестояние, полная сила года"},
+  {name:"Лугнасад", gen:"Лугнасада", ins:"Лугнасадом", m:8,  d:1,  season:"лето",  note:"первый сноп, жатва и ремесло"},
+  {name:"Мабон", gen:"Мабона", ins:"Мабоном",    m:9,  d:22, season:"осень", note:"равноденствие, счёт и благодарность"},
+  {name:"Самхейн", gen:"Самхейна", ins:"Самхейном",  m:10, d:31, season:"осень", note:"тонкая завеса, память, порог"},
+  {name:"Йоль", gen:"Йоля", ins:"Йолем",     m:12, d:21, season:"зима",  note:"солнце рождается заново"}
 ];
 
 /* Verified ephemeris goes HERE, one line per event, ISO dates.
@@ -638,7 +638,7 @@ function build(){
   const phase = frac < .2 ? "порог пройден" : frac < .55 ? "рост" : frac < .85 ? "полнота" : "собирание";
   const TIPS = {
     "порог пройден": `Год только повернулся. Не бегите. До ${next.gen} ещё далеко, а семя уже в земле.`,
-    "рост": `Середина между ${prevGen(items,prev.doy)} и ${next.gen}. Время делать, не обсуждать.`,
+    "рост": `Середина между ${prevIns(items,prev.doy)} и ${next.ins}. Время делать, не обсуждать.`,
     "полнота": `До ${next.gen} ${daysLeft} ${plural(daysLeft)}. Самая узкая часть колеса. Проверьте, что начали: живо оно или уже нет.`,
     "собирание": `До ${next.gen} ${daysLeft} ${plural(daysLeft)}, и это счёт. Доделайте, отпустите, освободите место.`
   };
@@ -697,9 +697,9 @@ function build(){
   drawPatreons();
 }
 
-function prevGen(items, doy){
+function prevIns(items, doy){
   const p = [...items].reverse().find(i=>i.doy <= doy);
-  return p ? p.gen : items[items.length-1].gen;
+  return p ? p.ins : items[items.length-1].ins;
 }
 function plural(n){
   const a=Math.abs(n)%100, b=a%10;
@@ -2000,6 +2000,6 @@ initPager();
   });
 })();
 </script>
-<script src="familiar.js?v=14"></script>
+<script src="familiar.js?v=15"></script>
 </body>
 </html>

@@ -468,7 +468,7 @@
     if (state.stage === 'egg') {
       state.taps++;
       ui.classList.remove('wobble'); void ui.offsetWidth; ui.classList.add('wobble');
-      var hints = ['…', 'стук', 'еще чуть-чуть', 'скоро, скоро'];
+      var hints = ['…', 'стук', 'ещё чуть-чуть', 'скоро, скоро'];
       say(hints[Math.min(state.taps - 1, hints.length - 1)], true);
       if (state.taps >= 3) hatchFamiliar(state.chosen);
       save();
