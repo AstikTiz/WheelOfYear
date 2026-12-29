@@ -45,7 +45,7 @@
                summer: 'images/cat/cat-summer.png', autumn: 'images/cat/cat-autumn.png' },
       young: { winter: 'images/cat/cat-young-winter.png', spring: 'images/cat/cat-young-spring.png',
                summer: 'images/cat/cat-young-summer.png', autumn: 'images/cat/cat-young-autumn.png' },
-      own: ['Я крался за зайцем. Зачем — не спрашивай. Коты так не объясняют.',
+      own: ['Я крался за зайцем. Зачем — не спрашивайте. Коты так не объясняют.',
             'Ночью я ходил по краю мира. Край оказался мягким, как мох.']
     },
     raven: {
@@ -59,7 +59,7 @@
       young: { winter: 'images/raven/raven-young-winter.png', spring: 'images/raven/raven-young-spring.png',
                summer: 'images/raven/raven-young-summer.png', autumn: 'images/raven/raven-young-autumn.png' },
       own: ['Я помню место, где лежит блестящее. Все вороны помнят. Это наше дело.',
-            'С высоты дуба твой год выглядит почти круглым. Почти.']
+            'С высоты дуба ваш год выглядит почти круглым. Почти.']
     },
     snake: {
       title: 'змея', epithet: 'Гладкая',
@@ -71,7 +71,7 @@
                summer: 'images/snake/snake-summer.png', autumn: 'images/snake/snake-autumn.png' },
       young: { winter: 'images/snake/snake-young-winter.png', spring: 'images/snake/snake-young-spring.png',
                summer: 'images/snake/snake-young-summer.png', autumn: 'images/snake/snake-young-autumn.png' },
-      own: ['Я сбросила кожу у тёплого камня. Старую оставь на алтаре — пригодится.',
+      own: ['Я сбросила кожу у тёплого камня. Старую оставьте на алтаре — пригодится.',
             'Языком я пробую не ветер, а сам воздух. Сегодня он сладковатый.']
     },
     listven: {
@@ -85,7 +85,7 @@
                summer: 'images/listven/listven-summer.png', autumn: 'images/listven/listven-autumn.png' },
       young: { winter: 'images/listven/listven-young-winter.png', spring: 'images/listven/listven-young-spring.png',
                summer: 'images/listven/listven-young-summer.png', autumn: 'images/listven/listven-young-autumn.png' },
-      own: ['Я сегодня перепрыгнул три пня подряд. Три! Не веришь — проверь мох.',
+      own: ['Я сегодня перепрыгнул три пня подряд. Три! Не верите — проверьте мох.',
             'Ушами я слышу, как растёт трава. Хрусть-хрусть. Нетерпеливо.']
     },
     dreven: {
@@ -98,8 +98,8 @@
                summer: 'images/dreven/dreven-summer.png', autumn: 'images/dreven/dreven-autumn.png' },
       young: { winter: 'images/dreven/dreven-young-winter.png', spring: 'images/dreven/dreven-young-spring.png',
                summer: 'images/dreven/dreven-young-summer.png', autumn: 'images/dreven/dreven-young-autumn.png' },
-      own: ['Мой мох сегодня гуще вчерашнего. Это хороший знак для твоих замыслов.',
-            'Я стоял неподвижно семь дней. Мимо прошли олень, две сныти и твоя мысль.']
+      own: ['Мой мох сегодня гуще вчерашнего. Это хороший знак для ваших замыслов.',
+            'Я стоял неподвижно семь дней. Мимо прошли олень, две сныти и ваша мысль.']
     },
     owl: {
       title: 'сова', epithet: 'Полуночница',
@@ -111,8 +111,8 @@
                summer: 'images/owl/owl-summer.png', autumn: 'images/owl/owl-autumn.png' },
       young: { winter: 'images/owl/owl-young-winter.png', spring: 'images/owl/owl-young-spring.png',
                summer: 'images/owl/owl-young-summer.png', autumn: 'images/owl/owl-young-autumn.png' },
-      own: ['Я видела вещие сны. За себя и за тебя — пока ты спала.',
-            'Глаз у меня два, а видится семью. Особенно то, что ты откладываешь.']
+      own: ['Я видела вещие сны. За себя и за вас — пока вы спали.',
+            'Глаз у меня два, а видится семью. Особенно то, что вы откладываете.']
     }
   };
 
@@ -121,17 +121,17 @@
   /* ---------- фразы ---------- */
 
   var PHRASES = {
-    winter: ['Зима держит землю, но не нас, да?', 'Погладь — лапы замёрзли.', 'Сегодня хорошо помолчать у огня. Вместе.',
-      'Я принюхался: весна где-то уже заварилась.', 'Не гоняйся за мной по снегу, догоню сам.'],
-    spring: ['Трава пробивается — значит, и твои планы пробьются.', 'Понюхай ветер. Пахнет началом.', 'Я выкопал тебе место под новое намерение.',
-      'Клевер сегодня особенно честный.', 'Беги со мной до той яблони. Ну или просто допиши заметку.'],
-    summer: ['День длинный — успеется всё.', 'Я весь день лежал на тёплом камне. Советую.', 'Солнце не спрашивает разрешения. И ты не спрашивай.',
+    winter: ['Зима держит землю, но не нас, да?', 'Погладьте — лапы замёрзли.', 'Сегодня хорошо помолчать у огня. Вместе.',
+      'Я принюхался: весна где-то уже заварилась.', 'Не гоняйтесь за мной по снегу, догоню сам.'],
+    spring: ['Трава пробивается — значит, и ваши планы пробьются.', 'Понюхайте ветер. Пахнет началом.', 'Я выкопал вам место под новое намерение.',
+      'Клевер сегодня особенно честный.', 'Бегите со мной до той яблони. Ну или просто допишите заметку.'],
+    summer: ['День длинный — успеется всё.', 'Я весь день лежал на тёплом камне. Советую.', 'Солнце не спрашивает разрешения. И вы не спрашивайте.',
       'Трава по колено — пора делать шаг.', 'Сегодня лень — это тоже ритуал.'],
-    autumn: ['Лист падает не потому что слабый, а потому что пора.', 'Я спрятал жёлудь. Найдёшь — загадаешь желание.',
-      'Ветер перебирает страницы гримуара сам.', 'Урожай снимают медленно. И день заканчивай медленно.', 'Собери сегодня что-то одно. Одно — уже урожай.'],
-    lonely: ['Ты меня совсем бросила. Ладно, я всё равно скучал.', 'Сколько дней! Я тут один грел яйцо… то есть камни.',
-      'Вернись почаще — я от этого расту, правда.'],
-    gift: ['Держи, принёс: {gift}. С праздником!', 'Это тебе. {gift} — я сам нашёл.', 'Праздник же! Лови: {gift}.']
+    autumn: ['Лист падает не потому что слабый, а потому что пора.', 'Я спрятал жёлудь. Найдёте — загадаете желание.',
+      'Ветер перебирает страницы гримуара сам.', 'Урожай снимают медленно. И день заканчивайте медленно.', 'Соберите сегодня что-то одно. Одно — уже урожай.'],
+    lonely: ['Вы меня совсем бросили. Ладно, я всё равно скучал.', 'Сколько дней! Я тут один грел яйцо… то есть камни.',
+      'Вернитесь почаще — я от этого расту, правда.'],
+    gift: ['Держите, принёс: {gift}. С праздником!', 'Это вам. {gift} — я сам нашёл.', 'Праздник же! Ловите: {gift}.']
   };
 
   /* ---------- хранилище ---------- */
@@ -385,7 +385,7 @@
       book.innerHTML = '<div class="sheet">' +
         '<div class="bh"><h3>Фамильяры</h3><span class="beta-tag">бета</span>' +
           '<button class="bx" type="button" aria-label="Закрыть">×</button></div>' +
-        '<p class="hint">Серые — тень: фамильяр ещё не встречен. Цветной — уже твой.</p>' +
+        '<p class="hint">Серые — тень: фамильяр ещё не встречен. Цветной — уже ваш.</p>' +
         '<div class="grid" id="fam-grid"></div>' +
         '<div class="detail" id="fam-detail"></div>' +
         '<div class="note">Кнопки β и весь этот блок — только на время проверки. ' +
@@ -492,7 +492,7 @@
       state.born = todayKey();
       state.taps = 0;
       if (img) { var s = currentSprite(); if (s) img.src = s; }
-      say('Привет! Я теперь живу тут. Заглядывай почаще — я от этого расту.', true);
+      say('Привет! Я теперь живу тут. Заглядывайте почаще — я от этого расту.', true);
       save();
       if (BETA && bookOpen) renderDetail();
     }
@@ -623,7 +623,7 @@
     var chosen = state.chosen === pv.key;
     var h = '<div class="prev" id="fam-prev">' + prev + '</div>' +
       '<p class="dname">' + f.title + ' · ' + f.epithet + '</p>' +
-      '<p class="dsub">' + (chosen ? 'выбран как твой' : 'пока тень') + ' · форм ' +
+      '<p class="dsub">' + (chosen ? 'выбран как ваш' : 'пока тень') + ' · форм ' +
         formsCount(f) + ' из 8</p>';
 
     h += '<div class="btns">' +
@@ -830,8 +830,8 @@
     var f = FAMILIARS[key];
     var s = formFor(f, 'adult', realSeason());
     if (s) { document.getElementById('fam-img').src = s; show(); }
-    sayHTML(f.title + ' ' + f.epithet + ' — пришёл к порогу. Примешь?' +
-      '<div id="fam-choice"><button data-yes>Приму</button><button data-no>Иди с миром</button></div>', true);
+    sayHTML(f.title + ' ' + f.epithet + ' — пришёл к порогу. Примете?' +
+      '<div id="fam-choice"><button data-yes>Принять</button><button data-no>Идите с миром</button></div>', true);
     var b = document.getElementById('fam-bubble');
     b.querySelector('[data-yes]').addEventListener('click', function () {
       state.chosen = key;
