@@ -91,7 +91,7 @@
     dreven: {
       title: 'древень', epithet: 'Корнехват',
       egg: EGG_FALLBACK,
-      hatchVideo: 'images/dreven/dreven_hatch.webm',
+      hatchVideo: 'images/dreven/dreven_hatch2.webm',
       born: 'images/dreven/dreven-born.png',
       portrait: 'images/dreven/dreven-portrait.jpg',
       adult: { winter: 'images/dreven/dreven-winter.png', spring: 'images/dreven/dreven-spring.png',
@@ -104,7 +104,7 @@
     owl: {
       title: 'сова', epithet: 'Полуночница',
       egg: EGG_FALLBACK,
-      hatchVideo: 'images/owl/owl_hatch.webm',
+      hatchVideo: 'images/owl/owl_hatch2.webm',
       born: 'images/owl/owl-born.png',
       portrait: 'images/owl/owl-portrait.jpg',
       adult: { winter: 'images/owl/owl-winter.png', spring: 'images/owl/owl-spring.png',
