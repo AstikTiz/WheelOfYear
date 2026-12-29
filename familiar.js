@@ -8,13 +8,17 @@
    - бета-кнопки: выбрать любого, посмотреть формы, вылупление,
      быстрый цикл развития (яйцо → юный → взрослый, все сезоны).
 
-   Для релиза: BETA = false. Кнопка β и вся панель исчезнут,
-   фамильяр будет приходить на праздники как раньше.
+   Бета-панель (кнопка β) включается сама только в тестовой сборке
+   приложения; в релизе её нет, фамильяр приходит на праздники как раньше.
    ============================================================ */
 (function () {
   'use strict';
 
-  var BETA = true;
+  /* Бета-панель живёт только в тестовой (debug) сборке приложения.
+     В релизном APK window.Koleso.isBeta() вернёт false — кнопки β нет.
+     В браузере её можно открыть адресом ?fam=beta. */
+  var BETA = (window.Koleso && typeof window.Koleso.isBeta === 'function' && window.Koleso.isBeta())
+    || location.search.indexOf('fam=beta') !== -1;
 
   var KEY = 'woy-familiar';
   var ADULT_AFTER_DAYS = 10;
@@ -389,7 +393,7 @@
         '<div class="grid" id="fam-grid"></div>' +
         '<div class="detail" id="fam-detail"></div>' +
         '<div class="note">Кнопки β и весь этот блок — только на время проверки. ' +
-          'Для релиза в familiar.js поставить BETA = false.</div>' +
+          'В релизной сборке этой кнопки нет.</div>' +
       '</div>';
       document.body.appendChild(book);
       book.querySelector('.bx').addEventListener('click', closeBook);

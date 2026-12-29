@@ -93,6 +93,12 @@ public class MainActivity extends Activity {
     }
 
     public class Bridge {
+        /** Бета-панель (кнопка β) — только в тестовой сборке, не в релизе. */
+        @JavascriptInterface
+        public boolean isBeta() {
+            return (getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0;
+        }
+
         /** Час, в который приходит уведомление (по умолчанию 9). */
         @JavascriptInterface
         public int wakeHour() {
