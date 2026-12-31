@@ -354,6 +354,13 @@
   }
   .notifbtn b{color:var(--gold);font-weight:normal}
 
+
+  /* заставка при открытии приложения: играет один раз, потом не мешает */
+  #splash{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;
+    background:rgba(14,10,7,.86);opacity:1;transition:opacity .45s ease}
+  #splash.out{opacity:0;pointer-events:none}
+  #splash video{max-width:94vw;max-height:94vh;width:auto;height:auto;display:block;
+    filter:drop-shadow(0 0 24px rgba(201,162,74,.25))}
 </style>
 </head>
 <body>
@@ -1998,6 +2005,25 @@ initPager();
     [].forEach.call(tabs.children,function(x){ x.className = x===b?'active':''; });
     drawRitual();
   });
+})();
+</script>
+<div id="splash" aria-hidden="true"><video id="splashVideo" src="images/splash_open.webm" muted playsinline preload="auto"></video></div>
+<script>
+(function(){
+  var box=document.getElementById('splash'), v=document.getElementById('splashVideo');
+  if(!box||!v) return;
+  var closed=false;
+  function close(){
+    if(closed) return; closed=true;
+    v.pause();
+    box.classList.add('out');
+    setTimeout(function(){ if(box.parentNode) box.parentNode.removeChild(box); }, 500);
+  }
+  v.addEventListener('ended', close);
+  v.addEventListener('error', close);
+  setTimeout(close, 14000);
+  var pr=v.play();
+  if(pr && pr.catch) pr.catch(function(){ /* автоплей запрещён — тихо убираем */ close(); });
 })();
 </script>
 <script src="familiar.js?v=15"></script>
