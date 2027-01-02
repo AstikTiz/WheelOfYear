@@ -1393,6 +1393,17 @@ function moonPhaseNow(){
   const age = ((now.getTime() - NEW_EPOCH) / 86400000 % SYN + SYN) % SYN;
   return Math.round(age / SYN * 8) % 8;
 }
+/* Ритуал дня недели: какая стихия и магия у дня, и когда лучше делать.
+   Порядок как у Date.getDay(): вс, пн, вт, ср, чт, пт, сб. */
+const WEEKDAY_NOTES=[
+ 'Воскресенье — Солнце: свет, здоровье, удача. Лучший час — первый свет, до полудня.',
+ 'Понедельник — Луна: вода, сны, дом и память. Лучший час — вечер, после заката.',
+ 'Вторник — Марс: огонь, свечи, смелость и защита. Лучший час — полдень.',
+ 'Среда — Меркурий: воздух, слова, письма и дороги. Лучший час — утро, до полудня.',
+ 'Четверг — Юпитер: земля, достаток, рост и учёба. Лучший час — утро.',
+ 'Пятница — Венера: любовь, красота, огонь и вода вместе. Лучший час — вечер.',
+ 'Суббота — Сатурн: земля, камни, границы и порядок. Лучший час — сумерки.'
+];
 function weekdayElement(){
   /* день недели по халдейскому ряду: Солнце и Марс огонь, Луна вода,
      Меркурий воздух, Юпитер и Сатурн земля, Венера огонь и вода вместе */
@@ -1424,6 +1435,7 @@ function dayExtras(){
   const now = new Date();
   const doy = dayOfYear(now.getFullYear(), now.getMonth() + 1, now.getDate());
   return {
+    weekday: WEEKDAY_NOTES[now.getDay()],
     moon: pickToday(MOON_PRACTICE[moonPhaseNow()]),
     element: pickToday(weekdayElement()),
     living: (function(){ const pools=[['Деревья',TREE_PRACTICE],['Кристаллы',CRYSTAL_PRACTICE],['Звери',BEAST_PRACTICE]]; const p=pools[doy%3]; return {label:p[0], text:p[1][doy%p[1].length]}; })(),
@@ -1504,7 +1516,7 @@ function drawRitual(){
   const mx=document.getElementById('mysteryText');
   if(mx){
     const ex=dayExtras();
-    let h='<b>Луна.</b> '+ex.moon+'<br><b>Стихия.</b> '+ex.element+'<br><b>'+ex.living.label+'.</b> '+ex.living.text;
+    let h='<b>День.</b> '+ex.weekday+'<br><b>Луна.</b> '+ex.moon+'<br><b>Стихия.</b> '+ex.element+'<br><b>'+ex.living.label+'.</b> '+ex.living.text;
     if(ex.sabbat) h+='<br><b>Колесо.</b> '+ex.sabbat;
     mx.innerHTML=h;
     const sf=document.getElementById('safetyText');
@@ -2026,6 +2038,6 @@ initPager();
   if(pr && pr.catch) pr.catch(function(){ /* автоплей запрещён — тихо убираем */ close(); });
 })();
 </script>
-<script src="familiar.js?v=15"></script>
+<script src="familiar.js?v=16"></script>
 </body>
 </html>

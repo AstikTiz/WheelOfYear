@@ -249,6 +249,18 @@ final class KolesoDays {
     };
 
     /* Третья строка уведомления: фаза луны названа прямо. Порядок как MOON_NAME. */
+    /* Ритуал дня недели (Эви, 2 янв 2027): стихия и магия дня, и когда лучше делать.
+       Порядок как у Calendar.DAY_OF_WEEK: вс, пн, вт, ср, чт, пт, сб. */
+    static final String[] WEEKDAY_NOTES = {
+        "Воскресенье — Солнце: свет, здоровье, удача. Лучший час — первый свет, до полудня.",
+        "Понедельник — Луна: вода, сны, дом и память. Лучший час — вечер, после заката.",
+        "Вторник — Марс: огонь, свечи, смелость и защита. Лучший час — полдень.",
+        "Среда — Меркурий: воздух, слова, письма и дороги. Лучший час — утро, до полудня.",
+        "Четверг — Юпитер: земля, достаток, рост и учёба. Лучший час — утро.",
+        "Пятница — Венера: любовь, красота, огонь и вода вместе. Лучший час — вечер.",
+        "Суббота — Сатурн: земля, камни, границы и порядок. Лучший час — сумерки."
+    };
+
     static final String[] NOTICE_MOON = {
         "Новолуние. Небо пусто и черно: время тихого намерения.",
         "Луна растёт. Тонкий серп в сумерках: время сеять без спешки.",
@@ -259,6 +271,10 @@ final class KolesoDays {
         "Луна убывает. Свет тает: время выдоха и прощания.",
         "Луна убывает. Свет тает: время выдоха и прощания."
     };
+
+    static String weekdayNote(Calendar now) {
+        return WEEKDAY_NOTES[now.get(Calendar.DAY_OF_WEEK) - 1];
+    }
 
     static int moonPhaseIndex(Calendar now) { return moonIndex(now); }
 
@@ -397,7 +413,7 @@ final class KolesoDays {
         int r = runeIndex(now);
         int mi = moonIndex(now);
         return wheel + "\n" + RUNE_GLYPH[r] + " " + RUNE_NAME[r] + " — " + RUNE_WORD[r]
-                + "\n" + NOTICE_MOON[mi];
+                + "\n" + weekdayNote(now) + "\n" + NOTICE_MOON[mi];
     }
 
     static String line(Calendar now) {
@@ -425,7 +441,7 @@ final class KolesoDays {
         String extra = "\nЛуна: " + moonPractice(now) + "\nСтихия: " + elementPractice(now);
         String sab = sabbatPractice(now, south);
         if (sab != null) extra += "\nКолесо: " + sab;
-        extra += "\n" + livingPractice(now) + "\n" + safetyNote(now);
+        extra += "\n" + weekdayNote(now) + "\n" + livingPractice(now) + "\n" + safetyNote(now);
         return s + "\n" + RUNE_GLYPH[r] + " " + RUNE_NAME[r] + " — " + RUNE_WORD[r]
                 + "\n" + moon + ritual + extra;
     }
